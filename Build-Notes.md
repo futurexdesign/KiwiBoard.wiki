@@ -30,11 +30,11 @@ The expansion header is spaced for normal .1in pin headers/socket.
 
 ### Build Process
 - If you have the ability to use a power supply that has a current limiter, it is recommended you use it for the first power up.   While the board does have a protective 10A PolyFuse installed, it is more similar to a slow-blow fuse than a circuit breaker. It isn't wise to count on it for powering up a new build if you can avoid it. 
--- If the PolyFuse does open, it will self-reset, but this may take quite awhile, as it is temperature based.  the internals of the polyfuse need to cool down in order to allow current to flow again. 
+- If the PolyFuse does open, it will self-reset, but this may take quite awhile, as it is temperature based.  the internals of the polyfuse need to cool down in order to allow current to flow again. 
 - It is recommended that the passive components and voltage regulator are installed first.  Power up the board with just these components installed and verify the 3.3V power rail is working as expected.   This can be easily found at pin 2 of the expansion header, or on the OLED and Encoder headers. 
--- Double check the orientation of the voltage regulator module.  Pin 1 is oriented towards the main 12V power input.  If you get it backwards, it will be destroyed in dramatic fashion 🔥   
+ - Double check the orientation of the voltage regulator module.  Pin 1 is oriented towards the main 12V power input.  If you get it backwards, it will be destroyed in dramatic fashion 🔥   
 - Once power rail is verified, the semiconductor parts can be installed. 
--- Use extra caution when soldering transistor Q1, the pin pitch is very tight for a through-hole part, and it is easy to short two pins.  Verify there is no short before powering on the board!
+- Use extra caution when soldering transistor Q1, the pin pitch is very tight for a through-hole part, and it is easy to short two pins.  Verify there is no short before powering on the board!
 - It is recommended that the Pico be flashed before installation on the board.
 - The Pico and Stepper board can be socketed if desired by using common .1in pin sockets.  This is not required, and for the stepper board, may not be recommended due to the motor current. 
 
