@@ -1,0 +1,45 @@
+# Build Notes
+
+## General Build Notes: 
+
+### TMC5160 SilentStepStick 
+
+The step stick should be easily available from various vendors.  Initial board was assembled using the official unit from Trinamic, which was the cheapest option once shipping was included.   Unit must be the TMC5160 version, as the built in motion controller is required.   
+- Ensure that the board you select is configured for SPI mode, or can be configured for SPI mode.   
+-- Some boards may require you to either cut a trace or solder a jumper to enable SPI mode, check the 
+-- Expected pinout: https://learn.watterott.com/silentstepstick/pinconfig/tmc5160/
+- The Trinamic board comes with no heatsink.  Under test usage, I've not yet see it get warm.   The IC does have overtemp protection built in, and will shut itself off if the temp gets too high.  The firmware will be adjusted to look for this error and intercept it should it occur.   Many of the aftermarket versions of the board come with heatsinks, they shouldn't affect anything, and can never hurt. 
+
+
+### RaspberryPi Pico
+Main micro-controller is a RaspberryPi Pico.  The board has a footprint which can accept the micro-controller in either a surface mount, or pin header configuration, depending on your taste.  
+- Pico W should work, but as of now, not tested.  There is no keepout area made for the antenna, so reception my not be ideal. 
+
+### Connectors
+#### Main Power Connectors
+Main power connector footprint is on a 5mm pitch.  High end option for connectors would be Phoenix LPT tool-less connectors.   If you can source them, they are very nice to work with.   SPT would be an option as well for a screw terminal version of the connector, which may be less expensive.  These connectors do not require a harness connector, they accept the bare wire. 
+
+#### OLED / Encoder  Connector
+The OLED and Encoder connectors are 5 pin JST PH series connectors.  You can usually find these in pre-terminated pig-tail harnesses, or in a kit that includes pre-terminated wires and the connector body. These should be easy to find anywhere in the world. 
+- Ex: https://www.amazon.com/Keszoox-Connector-Pre-Crimped-Housing-Adapter/dp/B096QG96J4 
+
+The OLED connector is 5 pin for BOM consolidation reasons, only 4 pins are required for the OLED connection.  Pin 5 can be left empty, it is NC. 
+
+#### Expansion header. 
+The expansion header is spaced for normal .1in pin headers/socket. 
+
+### Build Process
+- If you have the ability to use a power supply that has a current limiter, it is recommended you use it for the first power up.   While the board does have a protective 10A PolyFuse installed, it is more similar to a slow-blow fuse than a circuit breaker. It isn't wise to count on it for powering up a new build if you can avoid it. 
+-- If the PolyFuse does open, it will self-reset, but this may take quite awhile, as it is temperature based.  the internals of the polyfuse need to cool down in order to allow current to flow again. 
+- It is recommended that the passive components and voltage regulator are installed first.  Power up the board with just these components installed and verify the 3.3V power rail is working as expected.   This can be easily found at pin 2 of the expansion header, or on the OLED and Encoder headers. 
+-- Double check the orientation of the voltage regulator module.  Pin 1 is oriented towards the main 12V power input.  If you get it backwards, it will be destroyed in dramatic fashion 🔥   
+- Once power rail is verified, the semiconductor parts can be installed. 
+-- Use extra caution when soldering transistor Q1, the pin pitch is very tight for a through-hole part, and it is easy to short two pins.  Verify there is no short before powering on the board!
+- It is recommended that the Pico be flashed before installation on the board.
+- The Pico and Stepper board can be socketed if desired by using common .1in pin sockets.  This is not required, and for the stepper board, may not be recommended due to the motor current. 
+
+
+
+ 
+
+
