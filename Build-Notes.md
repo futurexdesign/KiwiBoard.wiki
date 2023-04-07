@@ -38,6 +38,46 @@ The expansion header is spaced for normal .1in pin headers/socket.
 - It is recommended that the Pico be flashed before installation on the board.
 - The Pico and Stepper board can be socketed if desired by using common .1in pin sockets.  This is not required, and for the stepper board, may not be recommended due to the motor current. 
 
+## Connector Pinout 
+
+### J5 - OLED  5 Pin JST PH connector
+Pin 1 is to the left, closest to the Pico 
+
+| Pin | Purpose |
+|-----|---------|
+| 1 | Ground |
+| 2 | 3.3V | 
+| 3 | I2C SDA | 
+| 4 | I2C SLC |
+| 5 | Not Connected | 
+
+### J6 - Encoder 5 Pin JST PH connector
+Pin 1 is to the left, closest to the Pico 
+
+| Pin | Purpose |
+|-----|---------|
+| 1 | Ground |
+| 2 | 3.3V | 
+| 3 | Encoder Button | 
+| 4 | Encoder Output 1 |
+| 5 | Encoder Output 2 | 
+
+
+### J7 - Expansion -  pin header
+Pin 1 is to the left, closest to left board edge.  
+
+
+| Pin | Purpose |
+|-----|---------|
+| 1 | Ground |
+| 2 | 3.3V | 
+| 3 | GPIO 0 (SPI0 MISO)  | 
+| 4 | GPIO 1 (SPI0 CS) |
+| 5 | GPIO 2 (SPI0 CLK) (I2C1 SDA) | 
+| 6 | GPIO 3 (SPI MOSI) (I2C1 SCL) |
+
+
+
 
 
  
