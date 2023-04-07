@@ -11,7 +11,7 @@ Recommended parts are from Mouser US unless noted.
 | D1 |  1N4148 | 1N4148 | 1N4148 | C14538  | Can be just about anything you have| 
 | J1 J2 J3 | Phoenix LPT 2 pin | 1190297 | KF2EDGV-5.0-2P | STP also acceptable if you want screw terminals | 
 | J4 | Phoenix LPT 4 pin | 1190299 | | STP also acceptable | 
-| J5 J6 | JST PH 5 pin | B5B-PH-K-S(LF)(SN) | xx | Generics acceptable |
+| J5 J6 | JST PH 5 pin | B5B-PH-K-S(LF)(SN) | C157993 | Generics acceptable |
 | K1 | 10A SPST Relay, 3v coil | G5LE-14 DC3 | C24585 | Exact version isn't super important as long as footprint is the same | 
 | Q1 | PN2222A | PN2222A | C896866  | Generic NPN, pick whatever is cheap | 
 | Q2 | TIP120 | TIP120 | C165098 | TIP122 may be substituted if 120 is out of stock | 
