@@ -19,14 +19,13 @@ Main micro-controller is a RaspberryPi Pico.  The board has a footprint which ca
 #### Main Power Connectors
 Main power connector footprint is on a 5mm pitch.  High end option for connectors would be Phoenix LPT tool-less connectors.   If you can source them, they are very nice to work with.   SPT would be an option as well for a screw terminal version of the connector, which may be less expensive.  These connectors do not require a harness connector, they accept the bare wire. 
 
-#### OLED / Encoder  Connector
-The OLED and Encoder connectors are 5 pin JST PH series connectors.  You can usually find these in pre-terminated pig-tail harnesses, or in a kit that includes pre-terminated wires and the connector body. These should be easy to find anywhere in the world. 
+#### LCD/ Encoder  Connector
+The LCDand Encoder connectors are JST PH series connectors.  You can usually find these in pre-terminated pig-tail harnesses, or in a kit that includes pre-terminated wires and the connector body. These should be easy to find anywhere in the world.  A 5 pin and 9 connector are needed.
 - Ex: https://www.amazon.com/Keszoox-Connector-Pre-Crimped-Housing-Adapter/dp/B096QG96J4 
 
-The OLED connector is 5 pin for BOM consolidation reasons, only 4 pins are required for the OLED connection.  Pin 5 can be left empty, it is NC. 
 
 #### Expansion header. 
-The expansion header is spaced for normal .1in pin headers/socket. 
+The expansion header is spaced for normal ..1" pin headers/socket ("Dupont Connectors"). 
 
 ### Build Process
 - If you have the ability to use a power supply that has a current limiter, it is recommended you use it for the first power up.   While the board does have a protective 10A PolyFuse installed, it is more similar to a slow-blow fuse than a circuit breaker. It isn't wise to count on it for powering up a new build if you can avoid it. 
