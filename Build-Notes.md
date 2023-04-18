@@ -40,8 +40,8 @@ The expansion header is spaced for normal ..1" pin headers/socket ("Dupont Conne
 
 ## Connector Pinout -- Rev2 Board
 
-### J5 - OLED  9 Pin JST PH connector
-Pin 1 is to the left, closest to the Pico 
+### J5 - LCD 9 Pin JST PH connector
+Pin 1 is to the *RIGHT* edge of the board.
 
 | Pin | Purpose |
 |-----|---------|
@@ -56,7 +56,7 @@ Pin 1 is to the left, closest to the Pico
 | 9 | LCD-MISO|
 
 ### J6 - Encoder 5 Pin JST PH connector
-Pin 1 is to the left, closest to the Pico 
+Pin 1 is to the *RIGHT* edge of the board.   Mount connector on back side of board. 
 
 | Pin | Purpose |
 |-----|---------|
