@@ -6,6 +6,7 @@
 
 The step stick should be easily available from various vendors.  Initial board was assembled using the official unit from Trinamic, which was the cheapest option once shipping was included.   Unit must be the TMC5160 version, as the built in motion controller is required.   
 - Ensure that the board you select is configured for SPI mode, or can be configured for SPI mode.   
+-- The TMC5160 SilentStepStick requires that you cut the SD jumper to enable SPI mode
 -- Some boards may require you to either cut a trace or solder a jumper to enable SPI mode, check the 
 -- Expected pinout: https://learn.watterott.com/silentstepstick/pinconfig/tmc5160/
 - The Trinamic board comes with no heatsink.  Under test usage, I've not yet see it get warm.   The IC does have overtemp protection built in, and will shut itself off if the temp gets too high.  The firmware will be adjusted to look for this error and intercept it should it occur.   Many of the aftermarket versions of the board come with heatsinks, they shouldn't affect anything, and can never hurt. 
