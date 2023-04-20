@@ -2,6 +2,8 @@
 
 ## General Build Notes: 
 
+General notes on things to look for when building the board: [Board-Layout-Overview.pdf](https://github.com/futurexdesign/KiwiBoard/files/11278860/Board-Layout-Overview.pdf
+
 ### TMC5160 SilentStepStick 
 
 The step stick should be easily available from various vendors.  Initial board was assembled using the official unit from Trinamic, which was the cheapest option once shipping was included.   Unit must be the TMC5160 version, as the built in motion controller is required.   
@@ -79,6 +81,7 @@ Pin 1 is to the left, closest to left board edge.
 | 4 | GPIO 1 (SPI0 CS) |
 | 5 | GPIO 2 (SPI0 CLK) (I2C1 SDA) | 
 | 6 | GPIO 3 (SPI MOSI) (I2C1 SCL) |
+
 
 
 
