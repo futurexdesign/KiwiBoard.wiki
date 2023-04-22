@@ -28,14 +28,16 @@ The LCDand Encoder connectors are JST PH series connectors.  You can usually fin
 
 
 #### Expansion header. 
-The expansion header is spaced for normal ..1" pin headers/socket ("Dupont Connectors"). 
+The expansion header is spaced for normal ..1" pin headers/socket ("Dupont Connectors").  In a normal build, this is left unpopulated. 
 
 ### Build Process
+- If using single row terminal blocks, these will not fill the entire footprint.    It is recommended that you mount the connector such that the part is mounted closest to the rest of the circuit it is connected to (So inboard in pretty much every case). It is also worth it to fill the empty holes with solder to increase current capacity across the pad. 
 - If you have the ability to use a power supply that has a current limiter, it is recommended you use it for the first power up.   While the board does have a protective 10A PolyFuse installed, it is more similar to a slow-blow fuse than a circuit breaker. It isn't wise to count on it for powering up a new build if you can avoid it. 
 - If the PolyFuse does open, it will self-reset, but this may take quite awhile, as it is temperature based.  the internals of the polyfuse need to cool down in order to allow current to flow again. 
 - It is recommended that the passive components and voltage regulator are installed first.  Power up the board with just these components installed and verify the 3.3V power rail is working as expected.   This can be easily found at pin 2 of the expansion header, or on the OLED and Encoder headers. 
  - Double check the orientation of the voltage regulator module.  Pin 1 is oriented towards the main 12V power input.  If you get it backwards, it will be destroyed in dramatic fashion 🔥   
 - Once power rail is verified, the semiconductor parts can be installed. 
+- Ensure that the stepper module is in SPI mode before installation. 
 - Use extra caution when soldering transistor Q1, the pin pitch is very tight for a through-hole part, and it is easy to short two pins.  Verify there is no short before powering on the board!
 - It is recommended that the Pico be flashed before installation on the board.
 - The Pico and Stepper board can be socketed if desired by using common .1in pin sockets.  This is not required, and for the stepper board, may not be recommended due to the motor current. 
@@ -43,7 +45,7 @@ The expansion header is spaced for normal ..1" pin headers/socket ("Dupont Conne
 ## Connector Pinout -- Rev2 Board
 
 ### J5 - LCD 9 Pin JST PH connector
-Pin 1 is to the *RIGHT* edge of the board.
+Pin 1 is to the **RIGHT** edge of the board.
 
 | Pin | Purpose |
 |-----|---------|
@@ -58,7 +60,7 @@ Pin 1 is to the *RIGHT* edge of the board.
 | 9 | LCD-MISO|
 
 ### J6 - Encoder 5 Pin JST PH connector
-Pin 1 is to the *RIGHT* edge of the board.   Mount connector on back side of board. 
+Pin 1 is to the **RIGHT** edge of the board.   Mount connector on back side of board. 
 
 | Pin | Purpose |
 |-----|---------|
@@ -70,8 +72,7 @@ Pin 1 is to the *RIGHT* edge of the board.   Mount connector on back side of boa
 
 
 ### J7 - Expansion -  pin header
-Pin 1 is to the left, closest to left board edge.  
-
+Pin 1 is to the **left**, closest to left board edge.  
 
 | Pin | Purpose |
 |-----|---------|
