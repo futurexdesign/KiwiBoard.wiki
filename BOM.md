@@ -16,7 +16,7 @@ Recommended parts are from Mouser US unless noted.
 | Q1 | PN2222A | PN2222A | C896866  | Generic NPN, pick whatever is cheap | 
 | Q2 | TIP120 | TIP120 | C165098 | TIP122 may be substituted if 120 is out of stock | 
 | R1 R3 | 330ohm Metal Film | MF1/4LCT52R331J | C173152 | | 
-| R2 | 10ohm metal film | | C138214 | |
+| R2 | 10ohm metal film | MFS1/4DCT52R10R0F | C138214 | |
 | U1 | Raspberry Pi Pico | | | Can use regular Pico, or header version, board supports either. |
 | U2 | 3.3v Regulator Module | N7803-1PV | C2916516 | LM78xx compatible switching regulator | 
 | U4 | TMC5160 SilentStepStick |  | There are lots available, I found the OEM to be cheapest.  All seem to share pinout. |
