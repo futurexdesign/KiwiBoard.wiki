@@ -24,10 +24,14 @@ Recommended parts are from Mouser US unless noted.
 ## Alternate Parts
 ### TMC5160 SilentStepStick
 - There are many options available for the TMC5160 SilentStepStick.   They are commonly used in 3d printers and CNC router projects.   The following have been identified as acceptable alternatives. 
--  FYSETC TMC5160 QHV   https://wiki.fysetc.com/QHV5160/ 
+-  FYSETC TMC5160 QHV   https://wiki.fysetc.com/QHV5160/   **UNVERIFIED**
      - This module can be found on Amazon and AliExpress.   It uses much larger MOSFETS than the Trinamic version, but does come supplied with a heat sink. 
      - This module has 4 extra pins along the edge which must be removed to fit the PCB footprint.   These aren't used by the KiwiBoard.  You can either flush cut them, or de-solder them, they will pull out easily with needle-nose pliers on one side, and soldering iron on the other, you can yank them right out.  
-     - This part comes preconfigured for SPI Mode.   No trace cutting is required to enable SPI mode, unlike the Trinamic version. 
+     - This part comes preconfigured for SPI Mode.   No trace cutting is required to enable SPI mode, unlike the Trinamic version. However it is unclear if we can set it such that SPI mode is on, and SD mode is off. 
+- BigTreeTech TMC5160 V1.3 **VERIFIED WORKING**
+    - This module is easily found on Amazon, AliExpress and others.  It also uses larger MOSFETS, and comes with a supplied heatsink.
+    - There is a set of 3 pads on the top, with a small jumper resistor,  This controls SD mode.   To set the board to SPI_MODE = 1, and SD_MODE = 0, this resistor must be switched to the opposite set of pads.  
+     
 
 ### PCB Terminal Blocks 
 The PCB layout is designed around using 5 2-place wire-to-board terminal blocks.   The specified part is Phoenix  LPT series connectors, with a 5MM , 2 row pin pitch.   These are a tool-less Wago style, lever actuated connector.   As they are tool-less, name-brand, and high-current rated, they are on the more expensive side of connectors.   The builder may swap in other connectors if they wish.  
