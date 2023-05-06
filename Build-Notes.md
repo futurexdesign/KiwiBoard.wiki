@@ -49,8 +49,8 @@ Pin 1 is to the **RIGHT** edge of the board.
 
 | Pin | Purpose |
 |-----|---------|
-| 1 | Ground |
-| 2 | 3.3V | 
+| 1 | 3.3v |
+| 2 | Ground| 
 | 3 | LCD-CS | 
 | 4 | LCD-RESET |
 | 5 | LCD-DC |
