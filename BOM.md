@@ -23,7 +23,8 @@ Recommended parts are from Mouser US unless noted.
 
 ## Alternate Parts
 ### TMC5160 SilentStepStick
-- There are many options available for the TMC5160 SilentStepStick.   They are commonly used in 3d printers and CNC router projects.   The following have been identified as acceptable alternatives. 
+- There are many options available for the TMC5160 SilentStepStick.   They are commonly used in 3d printers and CNC router projects.   The following have been identified as acceptable alternatives.  All of these will have to be modified slightly to make sure they are in the correct mode.  
+
 
 
 - BigTreeTech TMC5160 V1.3 **VERIFIED WORKING**
