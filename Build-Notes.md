@@ -54,8 +54,9 @@ The expansion header is spaced for normal ..1" pin headers/socket ("Dupont Conne
 
 ## Connector Pinout -- Rev2 Board
 
-### J5 - LCD 9 Pin JST PH connector
-Pin 1 is to the **RIGHT** edge of the board.
+### J5 - LCD 9 Pin JST PH connector.  Pinout in order of the pinout on the LCD module.  Verify connection is oriented correctly on the LCD side, as it is not keyed.  Connecting backwards may cause permanent damage to the LCD module. 
+
+**Pin 1 is to the **RIGHT** edge of the board.**
 
 | Pin | Purpose |
 |-----|---------|
@@ -70,7 +71,8 @@ Pin 1 is to the **RIGHT** edge of the board.
 | 9 | LCD-MISO|
 
 ### J6 - Encoder 5 Pin JST PH connector
-Pin 1 is to the **RIGHT** edge of the board.   Mount connector on back side of board. 
+**Pin 1 is to the **RIGHT** edge of the board (Viewed from top).   **
+**Mount connector on back side of board** Ground pin is closes to the near edge of the board. This is being mounted on the back to make the installation easier. 
 
 | Pin | Purpose |
 |-----|---------|
@@ -93,6 +95,26 @@ Pin 1 is to the **left**, closest to left board edge.
 | 5 | GPIO 2 (SPI0 CLK) (I2C1 SDA) | 
 | 6 | GPIO 3 (SPI MOSI) (I2C1 SCL) |
 
+# Main Wiring Connections 
+
+The Wiring of the KiwiBoard is much simplified when compared to the stock KiwiCleaner build.   The KiwiBoard becomes the hub of the machine, and connects directly to all of the other components with "home-run" wiring.  This eliminates the various junction points in the original wiring harness. 
+
+- Main input power is 12V up to 10A.  Ensure correct polarity, the board does **NOT** have any reverse polarity protection. 
+  - The board contains a 10A self-resetting PolyFuse for protection in case of gross overloading.   If this trips, the fuse will need to cool off to reset. 
+  - The main 12V input line can be switched if the user desires.  The board itself has no power-saving mode, or soft power-off functionality, so it should be powered off when not in use.  
+- Motor Connections 
+  - The motor connections should be oriented in the same order as they were connected to the original KiwiCleaner motor controller.  If the motor does not want to run smoothly, check that the A and B motor phases are connected correctly, and reverse any pairs that may not be correct.  
+  - Keep these wires are short as reasonably possible, and of sufficient gauge.   The motor can draw up to 3A when accelerating and decelerating though low speeds in a wash cycle. 
+- Heater Connection
+  - Heater element should be connected directly to the KiwiBoard, with no additional switches.  
+  - Polarity should be observed when connecting to the board.  
+  - Wires should be sufficiently sized for up to 8A of current at a minimum. 
+- Fan Connection 
+  - Fan should be connected directly to the KiwiBoard, and not tied into the heater connections in any way.   
+  - The KiwiBoard expects to have full control over the fan. 
+  - This is a low current connection, the wiring can be sized accordingly. 
+
+  
 
 
 
