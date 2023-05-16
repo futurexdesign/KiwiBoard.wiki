@@ -10,7 +10,7 @@ Recommended parts are from Mouser US unless noted.
 | C4 | 100uf 60v Electrolytic |EEU-FR1H101B| EEU-FR1J101B | Low ESR needed | 
 | D1 |  1N4148 | 1N4148 | 1N4148 | C14538  | Can be just about anything you have| 
 | J1 J2 J3 J4a/b| Phoenix LPT 2 pin | 1190297 | KF2EDGV-5.0-2P | SPT also acceptable if you want screw terminals | 
-| J4 | JST PH 9 pin | | | Generics Acceptable |
+| J4 | JST PH 9 pin | B9B-PH-K-S(LF)(SN) | | Generics Acceptable |
 | J6 | JST PH 5 pin | B5B-PH-K-S(LF)(SN) | C157993 | Generics acceptable |
 | K1 | 10A SPST Relay, 3v coil | G5LE-14 DC3 ( G5LE-1-DC3) | C24585 | Any of the G5LE DC3 variants from Omron will work, these seem in short supply, so substitute what you can get with a 3V coil. | 
 | Q1 | PN2222A | PN2222A | C896866  | Generic NPN, pick whatever is cheap | 
