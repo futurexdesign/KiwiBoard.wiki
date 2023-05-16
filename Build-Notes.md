@@ -4,13 +4,23 @@
 
 General notes on things to look for when building the board: [Board-Layout-Overview.pdf](https://github.com/futurexdesign/KiwiBoard/files/11278860/Board-Layout-Overview.pdf
 
-### TMC5160 SilentStepStick 
+## Stepper Board 
 
-The step stick should be easily available from various vendors.  Initial board was assembled using the official unit from Trinamic, which was the cheapest option once shipping was included.   Unit must be the TMC5160 version, as the built in motion controller is required.   
-- Ensure that the board you select is configured for SPI mode, or can be configured for SPI mode.   
-**- The TMC5160 SilentStepStick requires that you cut the SD jumper to enable SPI mode**
-- Some boards may require you to either cut a trace or solder a jumper to enable SPI mode, check the 
-- Expected pinout: https://learn.watterott.com/silentstepstick/pinconfig/tmc5160/
+No matter what 5160 board is used, it will need to be configured into the correct mode for use in the KiwiBoard. We need the SPI Mode enabled, so that we can communicate with the board.  We also need SD (Step/Direction) mode DISABLED so that the internal ramp generator controls the movement. 
+
+The single most common use of these stepper boards is in 3D printers. In that application, they set them to SPI_MODE=1 and SD_MODE=1, as they use their internal firmware to control all movement, and only use the SPI connection to configure the drive parameters.  
+
+**Setup Required**
+SPI_MODE = 1
+SD_MODE = 0 
+
+### TMC5160 SilentStepStick - Recommended Version
+
+This is the Official Trinamic Version of the StepStick. Ensure that the unit must be the TMC5160 version, as the built in motion controller is required.   
+**- The TMC5160 SilentStepStick requires that you cut the SD jumper to Disable SD mode, and only have SPI mode enabled. **
+- This trace is on the BOTTOM of the board: 
+<img width="438" alt="Screenshot 2023-05-16 at 10 11 24 AM" src="https://github.com/futurexdesign/KiwiBoard/assets/8275093/71707ead-1ad5-4b68-9646-7255cc96dc93">
+- Pinout: https://learn.watterott.com/silentstepstick/pinconfig/tmc5160/
 - The Trinamic board comes with no heatsink.  Under test usage, I've not yet see it get warm.   The IC does have overtemp protection built in, and will shut itself off if the temp gets too high.  The firmware will be adjusted to look for this error and intercept it should it occur.   Many of the aftermarket versions of the board come with heatsinks, they shouldn't affect anything, and can never hurt. 
 
 
