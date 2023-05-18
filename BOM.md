@@ -19,7 +19,7 @@ Recommended parts are from Mouser US unless noted.
 | R2 | 10ohm metal film | MFS1/4DCT52R10R0F | C138214 | |
 | U1 | Raspberry Pi Pico | | | Can use regular Pico, or header version, board supports either. |
 | U2 | 3.3v Regulator Module | N7803-1PV | C2916516 | LM78xx compatible switching regulator | 
-| U4 | TMC5160 SilentStepStick |  | There are lots available, I found the OEM to be cheapest.  All seem to share pinout. |
+| U4 | TMC5160 SilentStepStick | https://www.mouser.com/ProductDetail/700-TMC5160SILENTSTE | There are lots available, I found the OEM to be cheapest.  All seem to share pinout. |
 
 ## Alternate Parts
 ### TMC5160 SilentStepStick
