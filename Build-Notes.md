@@ -18,15 +18,17 @@ SD_MODE = 0
 
 This is the Official Trinamic Version of the StepStick. Ensure that the unit must be the TMC5160 version, as the built in motion controller is required.   
 **- The TMC5160 SilentStepStick requires that you cut the SD jumper to Disable SD mode, and only have SPI mode enabled. **
-- This trace is on the BOTTOM of the board.   ONLY cut the SD trace on the left side.  Do not cut the SPI jumper trace. You just need to make sure the 2 SD pads are no longer shorted together by the trace.  Use care not to cut too deep, it is a 4 layer board.   
-<img width="438" alt="Screenshot 2023-05-16 at 10 11 24 AM" src="https://github.com/futurexdesign/KiwiBoard/assets/8275093/71707ead-1ad5-4b68-9646-7255cc96dc93">
+- This trace is on the BOTTOM of the board.   ONLY cut the SD trace on the left side.  Do not cut the SPI jumper trace. You just need to make sure the 2 SD pads are no longer shorted together by the trace.  Use care not to cut too deep, it is a 4 layer board.
+
+![20230523_150706563_iOS](https://github.com/futurexdesign/KiwiBoard/assets/8275093/4a2456dc-9e8b-4cba-bbbc-237c7793b2c3)
+![Schematic View](https://github.com/futurexdesign/KiwiBoard/assets/8275093/71707ead-1ad5-4b68-9646-7255cc96dc93)   
 - Pinout: https://learn.watterott.com/silentstepstick/pinconfig/tmc5160/
 - The Trinamic board comes with no heatsink.  Under test usage, I've not yet see it get warm.   The IC does have overtemp protection built in, and will shut itself off if the temp gets too high.  The firmware will be adjusted to look for this error and intercept it should it occur.   Many of the aftermarket versions of the board come with heatsinks, they shouldn't affect anything, and can never hurt. 
 
 
 ### RaspberryPi Pico
 Main micro-controller is a RaspberryPi Pico.  The board has a footprint which can accept the micro-controller in either a surface mount, or pin header configuration, depending on your taste.  
-- Pico W should work, but as of now, not tested.  There is no keepout area made for the antenna, so reception my not be ideal. 
+- Pico W should work, but as of now, not tested.  There is no keep-out area made for the antenna, so reception my not be ideal. 
 
 ### Connectors
 #### Main Power Connectors
